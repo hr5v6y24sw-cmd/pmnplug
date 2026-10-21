@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-10-16T21:01:49.008Z",
+  "brands": {
+    "rhode": {
+      "records": 24,
+      "leadPhotosChanged": 16,
+      "galleryDuplicatesRemoved": 0,
+      "exactDuplicateIds": 0,
+      "exactDuplicateSources": 0,
+      "priceCalculationErrors": 0
+    },
+    "prada": {
+      "records": 3307,
+      "leadPhotosChanged": 2949,
+      "galleryDuplicatesRemoved": 0,
+      "exactDuplicateIds": 0,
+      "exactDuplicateSources": 0,
+      "priceCalculationErrors": 0
+    },
+    "miumiu": {
+      "records": 1142,
+      "leadPhotosChanged": 5,
+      "galleryDuplicatesRemoved": 0,
+      "exactDuplicateIds": 0,
+      "exactDuplicateSources": 0,
+      "priceCalculationErrors": 0
+    },
+    "loewe": {
+      "records": 2372,
+      "leadPhotosChanged": 0,
+      "galleryDuplicatesRemoved": 2325,
+      "exactDuplicateIds": 0,
+      "exactDuplicateSources": 0,
+      "priceCalculationErrors": 0
+    }
+  },
+  "scope": "Every stored record checked for source/SKU duplicates, calculation consistency, gallery duplicates and model grouping. Rhode lead images visually reviewed in full; other brands reviewed by image type and representative category, plus all perfume lead images in preceding audit. Availability and every remote image were not re-fetched."
+}

@@ -1,0 +1,1167 @@
+{
+  "checkedAt": "2026-10-21T07:30:32.828Z",
+  "totalBefore": 26716,
+  "totalAfter": 26731,
+  "checkedExisting": 21210,
+  "added": 15,
+  "priceChanged": 34,
+  "priceFilled": 0,
+  "becameUnavailable": 33,
+  "observations": 21225,
+  "failedPages": 148,
+  "unchangedDatesPreserved": true,
+  "removed": 0,
+  "pricingPreserved": {
+    "rate": 108,
+    "commission": 0.07,
+    "buyoutUpTo1000": 50,
+    "buyoutAbove1000": 100,
+    "deliveryIncluded": false
+  },
+  "manualRetained": [],
+  "quarantined": [],
+  "byCollection": {
+    "dg": {
+      "total": 2095,
+      "checked": 2082,
+      "added": 0
+    },
+    "burberry": {
+      "total": 3592,
+      "checked": 3587,
+      "added": 0
+    },
+    "rhode": {
+      "total": 24,
+      "checked": 7,
+      "added": 0
+    },
+    "lv": {
+      "total": 7658,
+      "checked": 7551,
+      "added": 0
+    },
+    "balenciaga": {
+      "total": 2246,
+      "checked": 0,
+      "added": 0
+    },
+    "prada": {
+      "total": 3340,
+      "checked": 3312,
+      "added": 11
+    },
+    "miumiu": {
+      "total": 1145,
+      "checked": 1117,
+      "added": 1
+    },
+    "longchamp": {
+      "total": 1202,
+      "checked": 1202,
+      "added": 0
+    },
+    "loewe": {
+      "total": 2375,
+      "checked": 1492,
+      "added": 3
+    },
+    "farfetch": {
+      "total": 833,
+      "checked": 829,
+      "added": 0
+    },
+    "rimowa": {
+      "total": 29,
+      "checked": 29,
+      "added": 0
+    },
+    "cartier": {
+      "total": 2170,
+      "checked": 0,
+      "added": 0
+    },
+    "vancleef": {
+      "total": 8,
+      "checked": 2,
+      "added": 0
+    },
+    "finds": {
+      "total": 14,
+      "checked": 0,
+      "added": 0
+    }
+  },
+  "priceChanges": [
+    {
+      "id": "FF-33993822",
+      "name": "T-shirt in cotton with logo printed",
+      "old": 58904,
+      "price": 51971,
+      "source": "https://www.farfetch.com/es/shopping/men/balenciaga-camiseta-de-algodon-con-logo-estampado-item-33993822.aspx",
+      "url": "https://pmnplug.com/#product=FF-33993822"
+    },
+    {
+      "id": "FF-35652783",
+      "name": "T-shirt with logo and effect in banda",
+      "old": 57980,
+      "price": 78087,
+      "source": "https://www.farfetch.com/es/shopping/men/balenciaga-camiseta-con-logo-y-efecto-de-banda-item-35652783.aspx",
+      "url": "https://pmnplug.com/#product=FF-35652783"
+    },
+    {
+      "id": "FF-38239810",
+      "name": "Shoulder bag Re-Edition 2005 Saffiano",
+      "old": 193385,
+      "price": 191883,
+      "source": "https://www.farfetch.com/es/shopping/women/prada-bolso-de-hombro-re-edition-2005-saffiano-item-38239810.aspx",
+      "url": "https://pmnplug.com/#product=FF-38239810"
+    },
+    {
+      "id": "FF-36668542",
+      "name": "Handbag Bonnie medium in leather",
+      "old": 312065,
+      "price": 308829,
+      "source": "https://www.farfetch.com/es/shopping/women/prada-bolso-de-mano-bonnie-mediano-de-piel-item-36668542.aspx",
+      "url": "https://pmnplug.com/#product=FF-36668542"
+    },
+    {
+      "id": "FF-38581637",
+      "name": "Bag Bonnie mini in leather",
+      "old": 285833,
+      "price": 305016,
+      "source": "https://www.farfetch.com/es/shopping/women/prada-bolso-bonnie-mini-de-piel-item-38581637.aspx",
+      "url": "https://pmnplug.com/#product=FF-38581637"
+    },
+    {
+      "id": "FF-31082369",
+      "name": "Shoulder bag Wander",
+      "old": 245502,
+      "price": 241342,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-de-hombro-wander-item-31082369.aspx",
+      "url": "https://pmnplug.com/#product=FF-31082369"
+    },
+    {
+      "id": "FF-39590912",
+      "name": "Bag Vivant in nappa leather",
+      "old": 337488,
+      "price": 340146,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-vivant-de-piel-de-napa-item-39590912.aspx",
+      "url": "https://pmnplug.com/#product=FF-39590912"
+    },
+    {
+      "id": "FF-37026792",
+      "name": "Shopper bag with logo in relief",
+      "old": 276588,
+      "price": 274392,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-shopper-con-logo-en-relieve-item-37026792.aspx",
+      "url": "https://pmnplug.com/#product=FF-37026792"
+    },
+    {
+      "id": "FF-38729317",
+      "name": "Shopper bag Ivy in leather nappa",
+      "old": 230364,
+      "price": 205634,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-shopper-ivy-de-piel-nappa-item-38729317.aspx",
+      "url": "https://pmnplug.com/#product=FF-38729317"
+    },
+    {
+      "id": "FF-37659290",
+      "name": "Handbag in matelassé",
+      "old": 183909,
+      "price": 176975,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-de-mano-de-matelasse-item-37659290.aspx",
+      "url": "https://pmnplug.com/#product=FF-37659290"
+    },
+    {
+      "id": "FF-27488412",
+      "name": "Shopper bag Arcadie",
+      "old": 293922,
+      "price": 297389,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-shopper-arcadie-item-27488412.aspx",
+      "url": "https://pmnplug.com/#product=FF-27488412"
+    },
+    {
+      "id": "FF-37474188",
+      "name": "Handbag in leather shiny",
+      "old": 343151,
+      "price": 331710,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-de-mano-de-piel-brillante-item-37474188.aspx",
+      "url": "https://pmnplug.com/#product=FF-37474188"
+    },
+    {
+      "id": "FF-25768699",
+      "name": "Shopper bag Arcadie",
+      "old": 299700,
+      "price": 293922,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-shopper-arcadie-item-25768699.aspx",
+      "url": "https://pmnplug.com/#product=FF-25768699"
+    },
+    {
+      "id": "FF-40162247",
+      "name": "Shopper bag with logo in relief",
+      "old": 345924,
+      "price": 343151,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-shopper-con-logo-en-relieve-item-40162247.aspx",
+      "url": "https://pmnplug.com/#product=FF-40162247"
+    },
+    {
+      "id": "FF-25768710",
+      "name": "Shoulder bag in calfskin with logo in relief",
+      "old": 253476,
+      "price": 251511,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-de-hombro-de-piel-de-becerro-con-logo-en-relieve-item-25768710.aspx",
+      "url": "https://pmnplug.com/#product=FF-25768710"
+    },
+    {
+      "id": "FF-33255652",
+      "name": "Shoulder bag Utilitaire",
+      "old": 351702,
+      "price": 348929,
+      "source": "https://www.farfetch.com/es/shopping/women/miu-miu-bolso-de-hombro-utilitaire-item-33255652.aspx",
+      "url": "https://pmnplug.com/#product=FF-33255652"
+    },
+    {
+      "id": "FF-35517881",
+      "name": "Shopper bag Le City mini",
+      "old": 212452,
+      "price": 238338,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-shopper-le-city-mini-item-35517881.aspx",
+      "url": "https://pmnplug.com/#product=FF-35517881"
+    },
+    {
+      "id": "FF-36788937",
+      "name": "Bag for phone Le City",
+      "old": 130636,
+      "price": 135605,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-para-telefono-le-city-item-36788937.aspx",
+      "url": "https://pmnplug.com/#product=FF-36788937"
+    },
+    {
+      "id": "FF-36665251",
+      "name": "Shoulder bag Le City Moto mini",
+      "old": 182984,
+      "price": 169002,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-de-hombro-le-city-moto-mini-item-36665251.aspx",
+      "url": "https://pmnplug.com/#product=FF-36665251"
+    },
+    {
+      "id": "FF-35227758",
+      "name": "Bag Le City small",
+      "old": 255209,
+      "price": 253476,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-le-city-pequeno-item-35227758.aspx",
+      "url": "https://pmnplug.com/#product=FF-35227758"
+    },
+    {
+      "id": "FF-37410016",
+      "name": "Handbag Le City",
+      "old": 127053,
+      "price": 126476,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-de-mano-le-city-item-37410016.aspx",
+      "url": "https://pmnplug.com/#product=FF-37410016"
+    },
+    {
+      "id": "FF-23786548",
+      "name": "Bag Rodeo",
+      "old": 461484,
+      "price": 449928,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-rodeo-item-23786548.aspx",
+      "url": "https://pmnplug.com/#product=FF-23786548"
+    },
+    {
+      "id": "FF-37302219",
+      "name": "Shopper bag Le City Uptown mini in leather",
+      "old": 240764,
+      "price": 237298,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-shopper-le-city-uptown-mini-de-piel-item-37302219.aspx",
+      "url": "https://pmnplug.com/#product=FF-37302219"
+    },
+    {
+      "id": "FF-34766293",
+      "name": "Handbag Rodeo small",
+      "old": 362796,
+      "price": 351702,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-de-mano-rodeo-pequeno-item-34766293.aspx",
+      "url": "https://pmnplug.com/#product=FF-34766293"
+    },
+    {
+      "id": "FF-27993824",
+      "name": "Shopper bag Rodeo small",
+      "old": 536598,
+      "price": 346155,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-shopper-rodeo-pequeno-item-27993824.aspx",
+      "url": "https://pmnplug.com/#product=FF-27993824"
+    },
+    {
+      "id": "FF-37826445",
+      "name": "Shopper bag Neo Classic",
+      "old": 301318,
+      "price": 300856,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-shopper-neo-classic-item-37826445.aspx",
+      "url": "https://pmnplug.com/#product=FF-37826445"
+    },
+    {
+      "id": "FF-39943813",
+      "name": "Handbag Rodeo small",
+      "old": 328590,
+      "price": 320385,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-de-mano-rodeo-pequeno-item-39943813.aspx",
+      "url": "https://pmnplug.com/#product=FF-39943813"
+    },
+    {
+      "id": "FF-29945593",
+      "name": "Shoulder bag Rodeo",
+      "old": 463217,
+      "price": 450621,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-de-hombro-rodeo-item-29945593.aspx",
+      "url": "https://pmnplug.com/#product=FF-29945593"
+    },
+    {
+      "id": "FF-39756258",
+      "name": "Keyring Le City",
+      "old": 54513,
+      "price": 55669,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-llavero-le-city-item-39756258.aspx",
+      "url": "https://pmnplug.com/#product=FF-39756258"
+    },
+    {
+      "id": "FF-34070551",
+      "name": "Shoulder bag Rodeo",
+      "old": 511175,
+      "price": 717103,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-de-hombro-rodeo-item-34070551.aspx",
+      "url": "https://pmnplug.com/#product=FF-34070551"
+    },
+    {
+      "id": "FF-13172908",
+      "name": "Shopper bag Navy Cabas small",
+      "old": 134680,
+      "price": 100159,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-shopper-navy-cabas-pequeno-item-13172908.aspx",
+      "url": "https://pmnplug.com/#product=FF-13172908"
+    },
+    {
+      "id": "FF-40049980",
+      "name": "Cesta Le City Basket medium",
+      "old": 137916,
+      "price": 131445,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-cesta-le-city-basket-mediana-item-40049980.aspx",
+      "url": "https://pmnplug.com/#product=FF-40049980"
+    },
+    {
+      "id": "FF-33081473",
+      "name": "Strap for bag with detail in tapas in botellas",
+      "old": 96577,
+      "price": 147161,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-correa-para-bolso-con-detalle-de-tapas-de-botellas-item-33081473.aspx",
+      "url": "https://pmnplug.com/#product=FF-33081473"
+    },
+    {
+      "id": "FF-16830238",
+      "name": "Belt bag Explorer with patch of the logo",
+      "old": 85714,
+      "price": 85021,
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-rinonera-explorer-con-parche-del-logo-item-16830238.aspx",
+      "url": "https://pmnplug.com/#product=FF-16830238"
+    }
+  ],
+  "addedExamples": [
+    {
+      "id": "PRADA-1BG677_RV44_F0002_V_OOO",
+      "url": "https://pmnplug.com/#product=PRADA-1BG677_RV44_F0002_V_OOO"
+    },
+    {
+      "id": "PRADA-1BG676_RV44_F0002_V_OOO",
+      "url": "https://pmnplug.com/#product=PRADA-1BG676_RV44_F0002_V_OOO"
+    },
+    {
+      "id": "PRADA-1N204P_2AOS_F0002",
+      "url": "https://pmnplug.com/#product=PRADA-1N204P_2AOS_F0002"
+    },
+    {
+      "id": "PRADA-SGD214_12NS_F0002_S_OOO",
+      "url": "https://pmnplug.com/#product=PRADA-SGD214_12NS_F0002_S_OOO"
+    },
+    {
+      "id": "PRADA-4P0723_5RU_F0009_F_ZFT0",
+      "url": "https://pmnplug.com/#product=PRADA-4P0723_5RU_F0009_F_ZFT0"
+    },
+    {
+      "id": "PRADA-UCN691_1928_F0424_S_OOO",
+      "url": "https://pmnplug.com/#product=PRADA-UCN691_1928_F0424_S_OOO"
+    },
+    {
+      "id": "PRADA-UMF304_19VL_F0002_S_OOO",
+      "url": "https://pmnplug.com/#product=PRADA-UMF304_19VL_F0002_S_OOO"
+    },
+    {
+      "id": "PRADA-UJL45C_60DR_F0112_S_OOO",
+      "url": "https://pmnplug.com/#product=PRADA-UJL45C_60DR_F0112_S_OOO"
+    },
+    {
+      "id": "PRADA-1FF001_2A00_F0007",
+      "url": "https://pmnplug.com/#product=PRADA-1FF001_2A00_F0007"
+    },
+    {
+      "id": "PRADA-SPRA54_E275_FE40N_C_060",
+      "url": "https://pmnplug.com/#product=PRADA-SPRA54_E275_FE40N_C_060"
+    },
+    {
+      "id": "PRADA-UCR76_19HP_F0008_S_141",
+      "url": "https://pmnplug.com/#product=PRADA-UCR76_19HP_F0008_S_141"
+    },
+    {
+      "id": "MIU-MJL014_14RT_F03UD_S_OOO",
+      "url": "https://pmnplug.com/#product=MIU-MJL014_14RT_F03UD_S_OOO"
+    }
+  ],
+  "unverifiedSources": [
+    {
+      "collection": "cartier",
+      "reason": "HTTP 403 on product and public index configuration"
+    }
+  ],
+  "errors": [
+    {
+      "id": "LV-M15165",
+      "source": "https://es.louisvuitton.com/esp-es/productos/baul-ceremonie-matcha-monogram-nvprod6150020v/M15165",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M10002",
+      "source": "https://es.louisvuitton.com/esp-es/productos/baul-coctelera-monogram-macassar-nvprod1260037v/M10002",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M15436",
+      "source": "https://es.louisvuitton.com/esp-es/productos/baul-malle-bibliotheque-monogram-nvprod7600211v/M15436",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28649",
+      "source": "https://es.louisvuitton.com/esp-es/productos/baul-malle-paravent-monogram-nvprod7570003v/M28649",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M10064",
+      "source": "https://es.louisvuitton.com/esp-es/productos/baul-party-monogram-eclipse-nvprod3190134v/M10064",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M11564",
+      "source": "https://es.louisvuitton.com/esp-es/productos/speedy-p9-con-bandolera-40-nvprod4900027v/M11564",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A709",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolsa-de-viaje-speedy-p9-40-con-bandolera-h40-nvprod7830116v/M2A709",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A036",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolsa-de-viaje-speedy-p9-40-con-bandolera-h40-nvprod7830108v/M2A036",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29406",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolsa-de-viaje-speedy-p9-40-reversible-con-bandolera-h40-nvprod7830107v/M29406",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M14022",
+      "source": "https://es.louisvuitton.com/esp-es/productos/speedy-p9-con-bandolera-50-nvprod4900051v/M14022",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M3A944",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-P00144378/M3A944",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28455",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod7670080v/M28455",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M27638",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod7270022v/M27638",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29942",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod8010096v/M29942",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28450",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod7540208v/M28450",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M24656",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod5210010v/M24656",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29608",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod7890046v/M29608",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M11343",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod5520066v/M11343",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M25404",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod5730043v/M25404",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29422",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod7540020v/M29422",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M25405",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-nvprod5580025v/M25405",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A733",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-bb-capucines-P00141754/M2A733",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29498",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-east-west-bb-capucines-nvprod7540204v/M29498",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A856",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-east-west-mini-capucines-P00142265/M2A856",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M23955",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-east-west-mini-capucines-nvprod5000016v/M23955",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29610",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-east-west-mini-capucines-nvprod7950015v/M29610",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M23947",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-east-west-mm-capucines-nvprod5000017v/M23947",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A853",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-edito-capucines-P00142268/M2A853",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29959",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-edito-capucines-nvprod8010094v/M29959",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A959",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-P00142264/M2A959",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-N31177",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-P00142552/N31177",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A182",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7980030v/M2A182",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29500",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7670082v/M29500",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M27301",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7670079v/M27301",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29439",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7540212v/M29439",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M27637",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7280156v/M27637",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29950",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod8010097v/M29950",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M11341",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod5770182v/M11341",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29951",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7890145v/M29951",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29612",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7950010v/M29612",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28329",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7670115v/M28329",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M24729",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod5660002v/M24729",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A443",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-capucines-nvprod7840112v/M2A443",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A887",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-snowball-capucines-P00142525/M2A887",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A862",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mini-snowball-capucines-P00142001/M2A862",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28688",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mm-capucines-nvprod7540216v/M28688",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M11349",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mm-capucines-nvprod5580024v/M11349",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29955",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mm-capucines-nvprod7890131v/M29955",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M25386",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mm-capucines-nvprod5520067v/M25386",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M24727",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mm-capucines-nvprod5210011v/M24727",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28713",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mm-capucines-nvprod7670081v/M28713",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29956",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-mm-souple-capucines-nvprod8010098v/M29956",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M10166",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-capucines-nano-capucines-nvprod5590050v/M10166",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A579",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-reversible-speedy-p9-25-con-bandolera-h40-nvprod7830136v/M2A579",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A455",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-reversible-speedy-p9-25-con-bandolera-h40-nvprod7830138v/M2A455",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28185",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-20-con-bandolera-h40-nvprod7260159v/M28185",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28187",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-20-con-bandolera-h40-nvprod7540308v/M28187",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28086",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-20-con-bandolera-h40-nvprod7540307v/M28086",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28188",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-25-con-bandolera-nvprod7540354v/M28188",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M28085",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-20-con-bandolera-h40-nvprod7540353v/M28085",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A405",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-20-con-bandolera-h40-nvprod7830104v/M2A405",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M11561",
+      "source": "https://es.louisvuitton.com/esp-es/productos/speedy-p9-con-bandolera-25-nvprod4900031v/M11561",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A412",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-25-con-bandolera-h40-nvprod7830110v/M2A412",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A411",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-25-con-bandolera-h40-nvprod7830115v/M2A411",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A407",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-25-con-bandolera-h40-nvprod7830113v/M2A407",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A420",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-25-con-bandolera-h40-nvprod7830106v/M2A420",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M13904",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-30-con-bandolera-h40-nvprod6010190v/M13904",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A417",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-30-con-bandolera-h40-nvprod7830112v/M2A417",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M29405",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-30-con-bandolera-h40-nvprod7600167v/M29405",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A418",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-30-con-bandolera-h40-nvprod7830105v/M2A418",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A408",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-30-reversible-con-bandolera-h40-nvprod7830114v/M2A408",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M2A409",
+      "source": "https://es.louisvuitton.com/esp-es/productos/bolso-speedy-p9-30-reversible-con-bandolera-h40-nvprod7830109v/M2A409",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-M26693",
+      "source": "https://es.louisvuitton.com/esp-es/productos/set-de-maletas-pyramide-bisten-50-80-g71-nvprod6760009v/M26693",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-Q9F71G",
+      "source": "https://es.louisvuitton.com/esp-es/productos/alianza-monogram-infini-de-oro-blanco-006768/Q9F71G",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "LV-1AFVYM",
+      "source": "https://es.louisvuitton.com/esp-es/productos/americana-de-lana-y-cachemir-nvprod5740271v/1AFVYM",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "LV-M14600",
+      "source": "https://es.louisvuitton.com/esp-es/productos/escritorio-secretaire-artiste-autres-toiles-monogram-nvprod6700121v/M14600",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-LS0928",
+      "source": "https://es.louisvuitton.com/esp-es/productos/hombre-nouveau-monde-nvprod7290049v/LS0928",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0929",
+      "source": "https://es.louisvuitton.com/esp-es/productos/hombre-sur-la-route-nvprod7290054v/LS0929",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-M02466",
+      "source": "https://es.louisvuitton.com/esp-es/productos/llavero-lv-iconic-monogram-multicolor-lv-x-tm-s00-nvprod5990002v/M02466",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0920",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-coeur-battant-nvprod7350003v/LS0920",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0777",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-fantasmagory-nvprod7010021v/LS0777",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0182",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-le-jour-se-leve-nvprod880051v/LS0182",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0922",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-matiere-noire-nvprod7290047v/LS0922",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0964",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-myriad-nvprod7290048v/LS0964",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0921",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-rose-des-vents-nvprod7290051v/LS0921",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-LS0397",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-spell-on-you-nvprod3170151v/LS0397",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-M26324",
+      "source": "https://es.louisvuitton.com/esp-es/productos/negro-jeans-capucines-nvprod7020015v/M26324",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W1YG20",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-automatico-tambour-de-40-mm-de-oro-amarillo-onix-y-zafiros-nvprod6040152v/W1YG20",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W1PT10",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-automatico-tambour-de-40-mm-de-platino-zafiros-y-rubies-nvprod6040151v/W1PT10",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W3PT41",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-con-tourbillon-volante-louis-vuitton-escale-worldtime-40-mm-platino-nvprod7220012v/W3PT41",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-Q1TC70",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-louis-vuitton-camionnette-nvprod7440051v/Q1TC70",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W3PGA0",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-louis-vuitton-escale-minute-repeater-40-mm-oro-rosa-nvprod7220015v/W3PGA0",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W3PT61",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-louis-vuitton-escale-twin-zone-de-41-mm-en-platino-y-diamantes-nvprod7220014v/W3PT61",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W3PT31",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-louis-vuitton-escale-automatico-405-mm-platino-y-diamantes-nvprod5780001v/W3PT31",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W1PG31",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-manual-tambour-bushido-automata-de-468-mm-en-oro-rosa-nvprod6350105v/W1PG31",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9WG71",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-tambour-taiko-arty-automata-42-mm-oro-blanco-nvprod7220016v/W9WG71",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9WG91",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-tambour-spin-time-air-antipode-automatico-425-mm-oro-blanco-nvprod8010322v/W9WG91",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9WG21",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-tambour-spin-time-air-antipode-automatico-425-mm-oro-blanco-nvprod6080105v/W9WG21",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9WG11",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-automatico-tambour-taiko-spin-time-air-flying-tourbillon-de-425-mm-en-oro-blanco-nvprod6080104v/W9WG11",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9PT21",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-tambour-spin-time-air-flying-tourbillon-automatico-425-mm-platino-nvprod8010323v/W9PT21",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9WG81",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-tambour-spin-time-air-automatico-425-mm-oro-blanco-nvprod8010325v/W9WG81",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9WG31",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-automatico-tambour-taiko-spin-time-air-de-425-mm-en-oro-blanco-ojo-de-halcon-y-diamantes-nvprod6080106v/W9WG31",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9WG52",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-tambour-spin-time-automatico-395-mm-oro-blanco-ojo-de-halcon-y-diamantes-nvprod6080108v/W9WG52",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-W9PG42",
+      "source": "https://es.louisvuitton.com/esp-es/productos/reloj-tambour-spin-time-automatico-395-mm-oro-rosa-opalo-y-zafiros-nvprod8010321v/W9PG42",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-LS0853",
+      "source": "https://es.louisvuitton.com/esp-es/productos/unisex-pacific-chill-nvprod7240009v/LS0853",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "LV-M15365",
+      "source": "https://es.louisvuitton.com/esp-es/productos/vajillero-malle-vaisselier-monogram-nvprod6340099v/M15365",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "LV-GI1301",
+      "source": "https://es.louisvuitton.com/esp-es/productos/funda-de-cuaderno-monogram-multicolore-jane-mm-lv-x-tm-nvprod5960008v/GI1301",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "FF-34726490",
+      "source": "https://www.farfetch.com/es/shopping/women/prada-mochila-re-nylon-mediana-item-34726490.aspx",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "FF-37080078",
+      "source": "https://www.farfetch.com/es/shopping/women/prada-bolso-de-hombro-con-placa-del-logo-item-37080078.aspx",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "FF-39041177",
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-bolso-shopper-bel-air-pequeno-item-39041177.aspx",
+      "error": "HTTP Error 410: Gone"
+    },
+    {
+      "id": "FF-40370967",
+      "source": "https://www.farfetch.com/es/shopping/women/balenciaga-rodeo-handbag-small-in-beigemoka-item-40370967.aspx",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "VCA-VCARP2R300",
+      "source": "https://www.vancleefarpels.com/es/es/collections/jewelry/alhambra/vcarp2r300---vintage-alhambra-pendant.html",
+      "error": "Source redirected outside the Spain storefront"
+    },
+    {
+      "id": "VCA-VCARP0J100",
+      "source": "https://www.vancleefarpels.com/es/es/collections/jewelry/flora/frivole/vcarp0j100---frivole-pendant-mini-model.html",
+      "error": "Source redirected outside the Spain storefront"
+    },
+    {
+      "id": "VCA-VCARP24000",
+      "source": "https://www.vancleefarpels.com/es/es/collections/jewelry/flora/frivole/vcarp24000---frivole-pendant-mini-model.html",
+      "error": "Source redirected outside the Spain storefront"
+    },
+    {
+      "id": "VCA-VCARP2DU00",
+      "source": "https://www.vancleefarpels.com/es/es/collections/jewelry/flora/frivole/vcarp2du00---frivole-pendant-3-flowers-mini-model.html",
+      "error": "Source redirected outside the Spain storefront"
+    },
+    {
+      "id": "VCA-VCARP3W300",
+      "source": "https://www.vancleefarpels.com/es/es/collections/jewelry/flora/frivole/vcarp3w300---frivole-pendant-mini-model.html",
+      "error": "Source redirected outside the Spain storefront"
+    },
+    {
+      "id": "VCA-VCARP4KM00",
+      "source": "https://www.vancleefarpels.com/es/es/collections/jewelry/alhambra/vcarp4km00---vintage-alhambra-long-necklace-20-motifs.html",
+      "error": "Source redirected outside the Spain storefront"
+    },
+    {
+      "id": "RHODE-P10064768",
+      "source": "https://www.sephora.es/p/glazing-milk---esencia-facial-con-ceramidas-P10064768.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000209349",
+      "source": "https://www.sephora.es/p/glazing-milk---esencia-facial-con-ceramidas-P1000209349.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000214710",
+      "source": "https://www.sephora.es/p/peptide-eye-prep---parches-antifatiga-para-el-contorno-de-ojos-P1000214710.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215950",
+      "source": "https://www.sephora.es/p/mini-rhode-kit---productos-esenciales-para--una--piel-glazed-P1000215950.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000214748",
+      "source": "https://www.sephora.es/p/pocket-brush---brocha-de-maquillaje-de-doble-punta-P1000214748.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215949",
+      "source": "https://www.sephora.es/p/glazing-mist---espray-facial-hidratante-P1000215949.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215941",
+      "source": "https://www.sephora.es/p/intensive-moisture-balm---b%C3%A1lsamo-de-hidratacion-intensiva-P1000215941.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215942",
+      "source": "https://www.sephora.es/p/comforting-daily-moisturizer---crema-hidratante-reconfortante-P1000215942.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000209346",
+      "source": "https://www.sephora.es/p/glazing-mist---espray-facial-hidratante-P1000209346.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215943",
+      "source": "https://www.sephora.es/p/peptide-glazing-fluid---serum-en-gel-con-efecto-rocio-P1000215943.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215985",
+      "source": "https://www.sephora.es/p/barrier-butter---b%C3%A1lsamo-de-hidratacion-intensiva-P1000215985.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215940",
+      "source": "https://www.sephora.es/p/pga-daily-cleanser---limpiador-diario-con-pga-P1000215940.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215990",
+      "source": "https://www.sephora.es/p/pga-daily-cleanser---limpiador-diario-con-pga-P1000215990.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000216001",
+      "source": "https://www.sephora.es/p/peptide-glazing-fluid---serum-en-gel-con-efecto-rocio-P1000216001.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000216000",
+      "source": "https://www.sephora.es/p/barrier-restore-cream---crema-hidratante-reconfortante-P1000216000.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000215951",
+      "source": "https://www.sephora.es/p/caffeine-reset---mascarilla-en-crema-reafirmante-P1000215951.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "RHODE-P1000216002",
+      "source": "https://www.sephora.es/p/baby-pretzel-bubble-bag---edicion-limitada-P1000216002.html",
+      "error": "No exact Sephora variant offers found"
+    },
+    {
+      "id": "FIND-PR27ZS16K08Z",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/pr27zs-16k08z-54-21.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-PR24ZS1AB0A7",
+      "source": "https://www.opticabassol.com/en/products/prada-pr-24zs-1ab0a7-56",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "FIND-PR19ZS1AB0A7",
+      "source": "https://www.lentiamo.es/prada-0pr-19zs-1ab0a7-55.html",
+      "error": "IncompleteRead(221151 bytes read)"
+    },
+    {
+      "id": "FIND-PR67ZS1BC5W1",
+      "source": "https://www.opticabassol.com/products/prada-pr-67zs-1bc5w1-56",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "FIND-GG2046S001",
+      "source": "https://isolani.com/boutique/de/occhiali-sole/889652624686-gucci-gg2046s-001-58.html",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "FIND-BB0474S001",
+      "source": "https://vistaexpert.it/es/products/balenciaga-bb0474s-001",
+      "error": "Exact product identity not exposed in structured data"
+    },
+    {
+      "id": "FIND-CL40238U01A",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/cl40238u-01a-55-19.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-CL40238U52A",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/cl40238u-52a-55-19.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-CL40216U01F",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/c40216u-01f-55-15.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-CL40194U01A",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/cl40194u-01a-52-22.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-CL40193I01A",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/cl40193i-01a-53-21.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-LW40115U30A",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/lw40115u-30a-57-18.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-LW40161U01A",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/loewe-slim-lw40161u-01a-54-16-negro.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FIND-MUA06S16K08Z",
+      "source": "https://www.visiofactory.es/gafas-de-sol/todas-las-solares/miu-miu-mu-a06s-16k08z-54-17-negro.html",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

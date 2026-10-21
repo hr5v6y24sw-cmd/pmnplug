@@ -1,0 +1,135 @@
+{
+  "checkedAt": "2026-10-16T20:34:43.320Z",
+  "sourceRecordsChecked": 23690,
+  "sourceRecordsAfter": 23673,
+  "exactDuplicateIds": 0,
+  "excludedArtworkEntries": [
+    {
+      "id": "LV-LS0750",
+      "name": "Mujer - Parfum eLVes Louis Vuitton",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-parfum-elves-louis-vuitton-nvprod6350122v/LS0750",
+      "redirectTo": "LV-LP0463",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0911",
+      "name": "Mujer & Hombre - Afternoon Swim",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-afternoon-swim-nvprod7440008v/LS0911",
+      "redirectTo": "LV-LP0484",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0666",
+      "name": "Mujer & Hombre - Ambre Levant",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-ambre-levant-nvprod7160003v/LS0666",
+      "redirectTo": "LV-LP0367",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0978",
+      "name": "Mujer & Hombre - Les Sables Roses",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-les-sables-roses-nvprod7350007v/LS0978",
+      "redirectTo": "LV-LP0531",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0769",
+      "name": "Mujer & Hombre - Sun Song",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-sun-song-nvprod6530002v/LS0769",
+      "redirectTo": "LV-LP0427",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0960",
+      "name": "EXTRAIT - Perfume Dancing Blossom",
+      "source": "https://es.louisvuitton.com/esp-es/productos/extrait-perfume-dancing-blossom-nvprod7290043v/LS0960",
+      "redirectTo": "LV-LP0524",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0966",
+      "name": "EXTRAIT - Perfume Rhapsody",
+      "source": "https://es.louisvuitton.com/esp-es/productos/extrait-perfume-rhapsody-nvprod7350010v/LS0966",
+      "redirectTo": "LV-LP0525",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0972",
+      "name": "EXTRAIT - Perfume Symphony",
+      "source": "https://es.louisvuitton.com/esp-es/productos/extrait-perfume-symphony-nvprod7350012v/LS0972",
+      "redirectTo": "LV-LP0527",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0925",
+      "name": "HOMBRE - L'IMMENSITE",
+      "source": "https://es.louisvuitton.com/esp-es/productos/hombre-limmensite-nvprod7350006v/LS0925",
+      "redirectTo": "LV-LP0474",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0926",
+      "name": "Hombre - Météore",
+      "source": "https://es.louisvuitton.com/esp-es/productos/hombre-meteore-nvprod7350008v/LS0926",
+      "redirectTo": "LV-LP0471",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0924",
+      "name": "Hombre - Perfume Imagination",
+      "source": "https://es.louisvuitton.com/esp-es/productos/hombre-perfume-imagination-nvprod7350005v/LS0924",
+      "redirectTo": "LV-LP0476",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0923",
+      "name": "Hombre - Perfume LV Lovers",
+      "source": "https://es.louisvuitton.com/esp-es/productos/hombre-perfume-lv-lovers-nvprod7290046v/LS0923",
+      "redirectTo": "LV-LP0473",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0914",
+      "name": "MUJER - ATTRAPE-RÊVES",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-attrape-reves-nvprod7350001v/LS0914",
+      "redirectTo": "LV-LP0479",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0954",
+      "name": "Mujer & Hombre - Ombre Nomade",
+      "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-ombre-nomade-nvprod7290050v/LS0954",
+      "redirectTo": "LV-LP0520",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0847",
+      "name": "Perfume Ink Mark Louis Vuitton",
+      "source": "https://es.louisvuitton.com/esp-es/productos/perfume-ink-mark-louis-vuitton-nvprod7900006v/LS0847",
+      "redirectTo": "LV-LP0456",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0848",
+      "name": "Perfume Moon Tale Louis Vuitton",
+      "source": "https://es.louisvuitton.com/esp-es/productos/perfume-moon-tale-louis-vuitton-nvprod7900007v/LS0848",
+      "redirectTo": "LV-LP0457",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    },
+    {
+      "id": "LV-LS0849",
+      "name": "Perfume Tea Storm Louis Vuitton",
+      "source": "https://es.louisvuitton.com/esp-es/productos/perfume-tea-storm-louis-vuitton-nvprod7900005v/LS0849",
+      "redirectTo": "LV-LP0455",
+      "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+    }
+  ],
+  "models": 19154,
+  "variantGroups": 2646,
+  "variantsGrouped": 4519,
+  "accessoryPricesAdded": 20,
+  "farfetchAdded": 24,
+  "farfetchTotal": 36,
+  "scope": "All records checked by source identity, model family, image URL and available variant attributes; colour/size/format records retained inside model options, not discarded.",
+  "bottlePhotosCorrected": 4
+}

@@ -1,0 +1,976 @@
+{
+  "checkedAt": "2026-10-17T12:02:04.197Z",
+  "products": 26731,
+  "detailsVerified": 5711,
+  "withSizes": 3930,
+  "images": 105249,
+  "collections": {
+    "dg": {
+      "products": 2095,
+      "models": 1728,
+      "withPrice": 2095,
+      "withPriceOnRequest": 0,
+      "lastPriceCheck": {
+        "checkedAt": "2026-10-19T19:23:51.426Z",
+        "products": 2095,
+        "detailPages": 2095,
+        "sourceVariants": 5891,
+        "priceChanged": 0,
+        "complete": true,
+        "availabilityVerified": false
+      },
+      "lastSizeCheck": {
+        "checkedAt": "2026-10-19T19:30:01.786Z",
+        "products": 2095,
+        "listedVariants": 5891,
+        "removedSizes": 0,
+        "addedSizes": 0,
+        "scope": "listed sizes only; inventory not exposed"
+      }
+    },
+    "burberry": {
+      "sitemapUrls": 3677,
+      "checkedPages": 3677,
+      "products": 3592,
+      "available": 2857,
+      "unavailablePages": 85,
+      "failedPages": 0,
+      "models": 2818,
+      "withPrice": 3592,
+      "withPriceOnRequest": 0
+    },
+    "lv": {
+      "sitemapPages": 7667,
+      "sitemapProductSkus": 7649,
+      "excludedEditorialLooks": 18,
+      "products": 7658,
+      "withSourceImage": 7669,
+      "withPrice": 487,
+      "withPriceOnRequest": 7171,
+      "indexCoverageComplete": true,
+      "detailsComplete": false,
+      "availabilityVerified": false,
+      "priceCategoryPagesScanned": 23,
+      "priceImportBlocker": "Official website returned Access denied during normal browser category navigation; remaining prices unavailable",
+      "perfumePriceRows": 69,
+      "perfumePricesFromIndexedOfficialPages": true,
+      "perfumeVolumesNeedingConfirmation": 43,
+      "models": 7626
+    },
+    "balenciaga": {
+      "categories": 12,
+      "completed": 12,
+      "pages": 214,
+      "failed": [],
+      "reportedTotals": [
+        {
+          "category": "https://www.balenciaga.com/es-es/regalos/gifts-for-home",
+          "total": 31,
+          "imported": 31
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/mujer/bolsos-de-mujer/ver-todo",
+          "total": 399,
+          "imported": 399
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/mujer/ropa-para-mujer/ver-todo",
+          "total": 381,
+          "imported": 381
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/mujer/zapatos-para-mujer/ver-todo",
+          "total": 176,
+          "imported": 176
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/mujer/pequena-marroquineria-para-mujer/ver-todo",
+          "total": 214,
+          "imported": 214
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/mujer/accesorios-para-mujer/ver-todo",
+          "total": 412,
+          "imported": 412
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/hombre/bolsos-para-hombre/ver-todo",
+          "total": 141,
+          "imported": 141
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/hombre/zapatos-para-hombre/ver-todo",
+          "total": 148,
+          "imported": 148
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/hombre/ropa-para-hombre/ver-todo",
+          "total": 351,
+          "imported": 351
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/fragrance/fragrances-view-all",
+          "total": 54,
+          "imported": 54
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/hombre/pequena-marroquineria/ver-todo",
+          "total": 150,
+          "imported": 150
+        },
+        {
+          "category": "https://www.balenciaga.com/es-es/hombre/accesorios/view-all-men-accessories",
+          "total": 296,
+          "imported": 296
+        }
+      ],
+      "products": 2246,
+      "photosMissing": 0,
+      "imageFailures": [],
+      "models": 1778,
+      "withPrice": 2245,
+      "withPriceOnRequest": 0
+    },
+    "prada": {
+      "products": 3340,
+      "withPrices": 3307,
+      "withImages": 3307,
+      "complete": false,
+      "detailsComplete": false,
+      "availabilityVerified": false,
+      "scope": "Selected main women/men categories and their public pagination; category and colour variants may be incomplete",
+      "categories": [
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/bags/c/10062EU",
+          "category": "Сумки",
+          "department": "Female",
+          "pages": 7,
+          "products": 172,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/c/10079EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 1,
+          "products": 0,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/shoes/c/10070EU",
+          "category": "Обувь",
+          "department": "Female",
+          "pages": 8,
+          "products": 179,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/small-leather-goods/c/10340EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 9,
+          "products": 200,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/bags/c/10143EU",
+          "category": "Сумки",
+          "department": "Male",
+          "pages": 6,
+          "products": 141,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/shoes/c/10149EU",
+          "category": "Обувь",
+          "department": "Male",
+          "pages": 8,
+          "products": 174,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/c/10156EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 1,
+          "products": 0,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/small-leather-goods/c/10346EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 7,
+          "products": 146,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/ready-to-wear/c/10130EU",
+          "category": "Одежда",
+          "department": "Male",
+          "pages": 21,
+          "products": 492,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/ready-to-wear/c/10048EU",
+          "category": "Одежда",
+          "department": "Female",
+          "pages": 26,
+          "products": 703,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/sunglasses/c/10163EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 4,
+          "products": 104,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/belts/c/10157EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 2,
+          "products": 37,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/hats-and-gloves/c/10160EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 5,
+          "products": 103,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/bag-charms-and-keychains/c/10161EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 2,
+          "products": 32,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/silks-and-scarves/c/10162EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 2,
+          "products": 48,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/fragrances/c/10159EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 1,
+          "products": 24,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/jewels/c/10622EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 3,
+          "products": 50,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/custom-belts/c/10158EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 2,
+          "products": 36,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/mens/accessories/ties-and-bow-ties/c/10164EU",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 2,
+          "products": 38,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/hats-and-gloves/c/10082EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 3,
+          "products": 64,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/pouches/c/10705EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 3,
+          "products": 52,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/headbands-and-hair-accessories/c/10083EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 3,
+          "products": 67,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/belts/c/10080EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 2,
+          "products": 47,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/silks-and-scarves/c/10085EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 5,
+          "products": 110,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/jewels/c/10621EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 6,
+          "products": 126,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/bag-charms-and-keychains/c/10084EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 3,
+          "products": 56,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "prada",
+          "url": "https://www.prada.com/es/es/womens/accessories/sunglasses/c/10086EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 6,
+          "products": 128,
+          "blocker": null,
+          "paginationExhausted": true
+        }
+      ],
+      "blocker": null,
+      "models": 2380,
+      "withPrice": 3307,
+      "withPriceOnRequest": 0
+    },
+    "miumiu": {
+      "products": 1145,
+      "withPrices": 1142,
+      "withImages": 1142,
+      "complete": false,
+      "detailsComplete": false,
+      "availabilityVerified": false,
+      "scope": "Selected main women/men categories and their public pagination; category and colour variants may be incomplete",
+      "categories": [
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/bags/c/10268EU",
+          "category": "Сумки",
+          "department": "Female",
+          "pages": 3,
+          "products": 75,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/accessories/c/10259EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 1,
+          "products": 0,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/shoes/c/10207EU",
+          "category": "Обувь",
+          "department": "Female",
+          "pages": 5,
+          "products": 120,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/small-leather-goods/c/10230EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 5,
+          "products": 114,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/fragrances/c/10242EU",
+          "category": "Красота",
+          "department": "Female",
+          "pages": 1,
+          "products": 17,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/fashion-jewellery/c/10235EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 4,
+          "products": 92,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/ready-to-wear/c/10216EU",
+          "category": "Одежда",
+          "department": "Female",
+          "pages": 12,
+          "products": 236,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/accessories/belts/c/10263EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 2,
+          "products": 30,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/accessories/eyewear/c/10267EU",
+          "category": "Очки",
+          "department": "Female",
+          "pages": 5,
+          "products": 116,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/accessories/hair-accessories/c/10262EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 3,
+          "products": 59,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/accessories/scarves-and-gloves/c/10808EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 5,
+          "products": 99,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/accessories/hats/c/10265EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 7,
+          "products": 110,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "miumiu",
+          "url": "https://www.miumiu.com/es/es/accessories/bag-accessories-and-keychains/c/10612EU",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 4,
+          "products": 82,
+          "blocker": null,
+          "paginationExhausted": true
+        }
+      ],
+      "blocker": null,
+      "models": 720,
+      "withPrice": 1142,
+      "withPriceOnRequest": 0
+    },
+    "longchamp": {
+      "products": 1202,
+      "withPrices": 1202,
+      "withImages": 1202,
+      "complete": false,
+      "detailsComplete": false,
+      "availabilityVerified": false,
+      "scope": "Selected main women/men categories and their public pagination; category and colour variants may be incomplete",
+      "categories": [
+        {
+          "brand": "longchamp",
+          "url": "https://www.longchamp.com/es/es/mujer/002/bolsos/002xsa/",
+          "category": "Сумки",
+          "department": "Female",
+          "pages": 10,
+          "products": 478,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "longchamp",
+          "url": "https://www.longchamp.com/es/es/mujer/002/accesorios/002600/",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 6,
+          "products": 285,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "longchamp",
+          "url": "https://www.longchamp.com/es/es/mujer/002/pequena-marroquineria/002500/",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 5,
+          "products": 200,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "longchamp",
+          "url": "https://www.longchamp.com/es/es/mujer/002/zapatos/002780/",
+          "category": "Обувь",
+          "department": "Female",
+          "pages": 1,
+          "products": 44,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "longchamp",
+          "url": "https://www.longchamp.com/es/es/mujer/002/pret-a-porter/002770/",
+          "category": "Одежда",
+          "department": "Female",
+          "pages": 5,
+          "products": 235,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "longchamp",
+          "url": "https://www.longchamp.com/es/es/hombre/001/bolsos/001xsa/",
+          "category": "Сумки",
+          "department": "Male",
+          "pages": 4,
+          "products": 164,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "longchamp",
+          "url": "https://www.longchamp.com/es/es/hombre/001/accesorios/001600/",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 3,
+          "products": 98,
+          "blocker": null,
+          "paginationExhausted": true
+        }
+      ],
+      "blocker": null,
+      "models": 452,
+      "withPrice": 1202,
+      "withPriceOnRequest": 0
+    },
+    "loewe": {
+      "products": 2375,
+      "withPrices": 2372,
+      "withImages": 2372,
+      "complete": false,
+      "detailsComplete": false,
+      "availabilityVerified": false,
+      "scope": "Selected main women/men categories and their public pagination; category and colour variants may be incomplete",
+      "categories": [
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/mujer/zapatos",
+          "category": "Обувь",
+          "department": "Female",
+          "pages": 7,
+          "products": 111,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/mujer/carteras-y-pequena-marroquineria",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 9,
+          "products": 138,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/mujer/fragrance",
+          "category": "Красота",
+          "department": "Unisex",
+          "pages": 2,
+          "products": 32,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/mujer/pret-a-porter-mujer",
+          "category": "Одежда",
+          "department": "Female",
+          "pages": 24,
+          "products": 371,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/hombre/bolsos",
+          "category": "Сумки",
+          "department": "Male",
+          "pages": 8,
+          "products": 122,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/hombre/zapatos",
+          "category": "Обувь",
+          "department": "Male",
+          "pages": 4,
+          "products": 49,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/mujer/bolsos",
+          "category": "Сумки",
+          "department": "Female",
+          "pages": 24,
+          "products": 375,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/hombre/marroquineria",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 7,
+          "products": 101,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/hombre/pret-a-porter-hombre",
+          "category": "Одежда",
+          "department": "Male",
+          "pages": 20,
+          "products": 310,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/hombre/accesorios",
+          "category": "Аксессуары",
+          "department": "Male",
+          "pages": 25,
+          "products": 399,
+          "blocker": null,
+          "paginationExhausted": true
+        },
+        {
+          "brand": "loewe",
+          "url": "https://www.loewe.com/eur/es/mujer/accesorios",
+          "category": "Аксессуары",
+          "department": "Female",
+          "pages": 49,
+          "products": 769,
+          "blocker": null,
+          "paginationExhausted": true
+        }
+      ],
+      "blocker": null,
+      "models": 1476,
+      "withPrice": 2372,
+      "withPriceOnRequest": 0
+    },
+    "farfetch": {
+      "products": 833,
+      "withPrices": 12,
+      "withImages": 12,
+      "complete": false,
+      "detailsComplete": false,
+      "availabilityVerified": false,
+      "scope": "12 individually verified indexed product pages; selected bag examples, not full Farfetch catalog",
+      "categories": [],
+      "blocker": "Direct Farfetch catalog access returned HTTP 403; only individually indexed product pages were used",
+      "models": 833,
+      "withPrice": 36,
+      "withPriceOnRequest": 0
+    },
+    "rhode": {
+      "products": 24,
+      "options": 70,
+      "priceMode": "request",
+      "models": 18,
+      "withPrice": 0,
+      "withPriceOnRequest": 24
+    },
+    "rimowa": {
+      "products": 29,
+      "models": 17
+    },
+    "cartier": {
+      "products": 2170,
+      "models": 2170
+    },
+    "vancleef": {
+      "products": 8,
+      "models": 8
+    },
+    "finds": {
+      "products": 14,
+      "models": 14,
+      "photos": 51,
+      "checkedAt": "2026-10-19T19:30:01.786Z",
+      "onModelPhotos": 4
+    }
+  },
+  "rhodePricing": "quote on request",
+  "pricing": {
+    "rate": 108,
+    "commission": 0.07,
+    "buyoutUpTo1000": 50,
+    "buyoutAbove1000": 100,
+    "deliveryIncluded": false
+  },
+  "beauty": {
+    "products": 536,
+    "perfumes": 250
+  },
+  "models": 22038,
+  "audit": {
+    "checkedAt": "2026-10-16T20:34:43.320Z",
+    "sourceRecordsChecked": 23690,
+    "sourceRecordsAfter": 23673,
+    "exactDuplicateIds": 0,
+    "excludedArtworkEntries": [
+      {
+        "id": "LV-LS0750",
+        "name": "Mujer - Parfum eLVes Louis Vuitton",
+        "source": "https://es.louisvuitton.com/esp-es/productos/mujer-parfum-elves-louis-vuitton-nvprod6350122v/LS0750",
+        "redirectTo": "LV-LP0463",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0911",
+        "name": "Mujer & Hombre - Afternoon Swim",
+        "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-afternoon-swim-nvprod7440008v/LS0911",
+        "redirectTo": "LV-LP0484",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0666",
+        "name": "Mujer & Hombre - Ambre Levant",
+        "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-ambre-levant-nvprod7160003v/LS0666",
+        "redirectTo": "LV-LP0367",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0978",
+        "name": "Mujer & Hombre - Les Sables Roses",
+        "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-les-sables-roses-nvprod7350007v/LS0978",
+        "redirectTo": "LV-LP0531",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0769",
+        "name": "Mujer & Hombre - Sun Song",
+        "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-sun-song-nvprod6530002v/LS0769",
+        "redirectTo": "LV-LP0427",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0960",
+        "name": "EXTRAIT - Perfume Dancing Blossom",
+        "source": "https://es.louisvuitton.com/esp-es/productos/extrait-perfume-dancing-blossom-nvprod7290043v/LS0960",
+        "redirectTo": "LV-LP0524",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0966",
+        "name": "EXTRAIT - Perfume Rhapsody",
+        "source": "https://es.louisvuitton.com/esp-es/productos/extrait-perfume-rhapsody-nvprod7350010v/LS0966",
+        "redirectTo": "LV-LP0525",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0972",
+        "name": "EXTRAIT - Perfume Symphony",
+        "source": "https://es.louisvuitton.com/esp-es/productos/extrait-perfume-symphony-nvprod7350012v/LS0972",
+        "redirectTo": "LV-LP0527",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0925",
+        "name": "HOMBRE - L'IMMENSITE",
+        "source": "https://es.louisvuitton.com/esp-es/productos/hombre-limmensite-nvprod7350006v/LS0925",
+        "redirectTo": "LV-LP0474",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0926",
+        "name": "Hombre - Météore",
+        "source": "https://es.louisvuitton.com/esp-es/productos/hombre-meteore-nvprod7350008v/LS0926",
+        "redirectTo": "LV-LP0471",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0924",
+        "name": "Hombre - Perfume Imagination",
+        "source": "https://es.louisvuitton.com/esp-es/productos/hombre-perfume-imagination-nvprod7350005v/LS0924",
+        "redirectTo": "LV-LP0476",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0923",
+        "name": "Hombre - Perfume LV Lovers",
+        "source": "https://es.louisvuitton.com/esp-es/productos/hombre-perfume-lv-lovers-nvprod7290046v/LS0923",
+        "redirectTo": "LV-LP0473",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0914",
+        "name": "MUJER - ATTRAPE-RÊVES",
+        "source": "https://es.louisvuitton.com/esp-es/productos/mujer-attrape-reves-nvprod7350001v/LS0914",
+        "redirectTo": "LV-LP0479",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0954",
+        "name": "Mujer & Hombre - Ombre Nomade",
+        "source": "https://es.louisvuitton.com/esp-es/productos/mujer-hombre-ombre-nomade-nvprod7290050v/LS0954",
+        "redirectTo": "LV-LP0520",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0847",
+        "name": "Perfume Ink Mark Louis Vuitton",
+        "source": "https://es.louisvuitton.com/esp-es/productos/perfume-ink-mark-louis-vuitton-nvprod7900006v/LS0847",
+        "redirectTo": "LV-LP0456",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0848",
+        "name": "Perfume Moon Tale Louis Vuitton",
+        "source": "https://es.louisvuitton.com/esp-es/productos/perfume-moon-tale-louis-vuitton-nvprod7900007v/LS0848",
+        "redirectTo": "LV-LP0457",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      },
+      {
+        "id": "LV-LS0849",
+        "name": "Perfume Tea Storm Louis Vuitton",
+        "source": "https://es.louisvuitton.com/esp-es/productos/perfume-tea-storm-louis-vuitton-nvprod7900005v/LS0849",
+        "redirectTo": "LV-LP0455",
+        "reason": "Personalisation/artwork entry; actual perfume bottle retained"
+      }
+    ],
+    "models": 19154,
+    "variantGroups": 2646,
+    "variantsGrouped": 4519,
+    "accessoryPricesAdded": 20,
+    "farfetchAdded": 24,
+    "farfetchTotal": 36,
+    "scope": "All records checked by source identity, model family, image URL and available variant attributes; colour/size/format records retained inside model options, not discarded.",
+    "bottlePhotosCorrected": 4
+  },
+  "lastRefresh": {
+    "checkedAt": "2026-10-21T07:30:32.828Z",
+    "checkedExisting": 21210,
+    "totalBefore": 26716,
+    "totalAfter": 26731,
+    "added": 15,
+    "priceChanged": 34,
+    "priceFilled": 0,
+    "becameUnavailable": 33,
+    "complete": false,
+    "report": "catalog-refresh-report.json"
+  }
+}
